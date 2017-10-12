@@ -1,4 +1,4 @@
-Welcome to the  JSHIELDwiki!
+Welcome to the  JSHIELD wiki!
 ===========================
 
 JWEBAGENTPART2 (JSHIELD)  is  invented   by  wilmix  jemin  j in  JDollar(JWEB) P.L  at  year  2017  is  focused  for  high  security  with  encoding  and  decoding  the  text  with  encryption. It is  focused  for  high  security  with  encoding  and  decoding  the  text  with  encryption.
